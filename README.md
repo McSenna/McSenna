@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="McSenna" src="assets/header-light.svg" width="100%">
+  <img alt="KAPE" src="assets/header-light.svg" width="100%">
 </picture>
 
 I build web and mobile apps, from the interface down to the API and the database. Most of my recent work is for local communities: health centers, barangay services and disaster relief.
